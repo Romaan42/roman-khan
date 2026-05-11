@@ -3,7 +3,7 @@ import { FaDribbble, FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { IoLocationOutline, IoMailOutline } from "react-icons/io5";
 import { MdOutlinePhone } from "react-icons/md";
-import FormData from "../components/contact/FormData";
+import FormData from "../../components/contact/FormData";
 
 
 const ContactPage = () => {

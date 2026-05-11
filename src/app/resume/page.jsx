@@ -1,5 +1,5 @@
 import React from "react";
-import SkillsSection from "../components/home/SkillsSection";
+import SkillsSection from "../../components/home/SkillsSection";
 
 const ResumePage = () => {
 
