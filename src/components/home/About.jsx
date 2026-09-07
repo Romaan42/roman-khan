@@ -10,7 +10,7 @@ export default function About() {
                     {/* Image */}
                     <div className="relative order-2 lg:order-1">
                         <Image
-                            src="/my-image.jpg"
+                            src="https://res.cloudinary.com/druroxxha/image/upload/v1788768403/Gemini_Generated_Image_iuakfhiuakfhiuak_r8enf2.jpg"
                             alt="Roman Khan"
                             width={500}
                             height={600}
