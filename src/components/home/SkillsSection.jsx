@@ -1,8 +1,19 @@
-import React from "react";
-import { FaCss3, FaDatabase, FaGit, FaHtml5, FaNodeJs, FaReact } from "react-icons/fa";
+import {
+    FaCss3,
+    FaDatabase,
+    FaGit,
+    FaHtml5,
+    FaNodeJs,
+    FaReact,
+    FaDocker,
+    FaGithub,
+    FaPython,
+} from "react-icons/fa";
+
+import { BiLogoPostgresql } from "react-icons/bi";
+import { SiExpress, SiFlask, SiMongodb, SiMysql } from "react-icons/si";
 import { IoLogoJavascript } from "react-icons/io";
 import { RiNextjsFill } from "react-icons/ri";
-import { FaTabletScreenButton } from "react-icons/fa6";
 
 export default function SkillsSection() {
     let skills = [
@@ -18,19 +29,66 @@ export default function SkillsSection() {
             proficiency: 88,
         },
         { name: "React.js", icon: <FaReact />, proficiency: 92 },
-    ];
-
-    let frameWorks = [
-        { name: "Node js", icon: <FaNodeJs />, proficiency: 90 },
-        { name: "Express js", icon: "EX", proficiency: 80 },
         {
-            name: "MongoDb",
-            icon: <FaDatabase />,
-            proficiency: 95,
+            name: "Python",
+            icon: <FaPython />,
+            proficiency: 80,
         },
-        { name: "Next.js", icon: <RiNextjsFill />, proficiency: 91 },
     ];
 
+    const frameWorks = [
+        {
+            name: "Node.js",
+            icon: <FaNodeJs />,
+            proficiency: 90,
+        },
+        {
+            name: "Express.js",
+            icon: <SiExpress />,
+            proficiency: 88,
+        },
+        {
+            name: "MongoDB",
+            icon: <SiMongodb />,
+            proficiency: 90,
+        },
+        {
+            name: "MySQL",
+            icon: <SiMysql />,
+            proficiency: 85,
+        },
+        {
+            name: "PostgreSQL",
+            icon: <BiLogoPostgresql />,
+            proficiency: 82,
+        },
+
+        {
+            name: "Flask",
+            icon: <SiFlask />,
+            proficiency: 80,
+        },
+        {
+            name: "Next.js",
+            icon: <RiNextjsFill />,
+            proficiency: 90,
+        },
+        {
+            name: "Docker",
+            icon: <FaDocker />,
+            proficiency: 75,
+        },
+        {
+            name: "Git",
+            icon: <FaGit />,
+            proficiency: 90,
+        },
+        {
+            name: "GitHub",
+            icon: <FaGithub />,
+            proficiency: 90,
+        },
+    ];
 
     return (
         <section className="py-20 bg-gray-50">

@@ -10,7 +10,7 @@ const ResumePage = () => {
                     <div className="text-center mb-12">
                         <h1 className="text-5xl md:text-6xl font-bold mb-6">Resume</h1>
                         <p className="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto mb-8">
-                            Experienced web developer with expertise in React.js, Node.js, Express.js, mongoDb, Next.js and modern frontend and backend technologies
+                            Full Stack & Cloud Engineer specializing in MERN stack, Next.js, Docker containerization, and AWS cloud solutions.
                         </p>
                         <a
                             href="#"
@@ -31,7 +31,7 @@ const ResumePage = () => {
                             Work Experience
                         </h2>
                         <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                            My professional journey in web development and React.js
+                            My professional journey in full-stack web development and cloud engineering
                         </p>
                     </div>
                     <div className="relative">
@@ -43,7 +43,7 @@ const ResumePage = () => {
                                     <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                                         <div>
                                             <h3 className="text-2xl font-bold text-gray-900 mb-1">
-                                                Senior Frontend Developer
+                                                Senior Full Stack & Cloud Engineer
                                             </h3>
                                             <p className="text-lg text-blue-600 font-semibold">
                                                 TechFlow Solutions
@@ -60,35 +60,31 @@ const ResumePage = () => {
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Lead development of React.js applications serving 100K+
-                                                users
+                                                Architected high-throughput MERN stack and Next.js web applications serving over 100K+ active monthly users
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Architect and implement responsive web interfaces using
-                                                HTML5, CSS3, and JavaScript
+                                                Containerized microservices using Docker and orchestrated automated CI/CD deployment pipelines on AWS (ECS, EC2, S3)
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Collaborate with UX/UI designers to create pixel-perfect
-                                                implementations
+                                                Designed high-performance REST and GraphQL APIs backed by optimized MongoDB schemas and indexing strategies
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Mentor junior developers and conduct code reviews
+                                                Mentored junior developers on Next.js App Router best practices, Docker container workflows, and cloud architecture
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Optimize application performance resulting in 40% faster
-                                                load times
+                                                Leveraged AWS CloudFront and Next.js Server-Side Rendering (SSR) to reduce application load times by 40%
                                             </span>
                                         </li>
                                     </ul>
@@ -100,7 +96,7 @@ const ResumePage = () => {
                                     <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                                         <div>
                                             <h3 className="text-2xl font-bold text-gray-900 mb-1">
-                                                Frontend Developer
+                                                MERN Stack Developer
                                             </h3>
                                             <p className="text-lg text-blue-600 font-semibold">
                                                 Digital Innovations Ltd
@@ -115,35 +111,31 @@ const ResumePage = () => {
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Developed and maintained React.js components for
-                                                e-commerce platform
+                                                Developed full-stack web applications utilizing React, Node.js, Express.js, and MongoDB
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Implemented responsive designs using CSS3 and modern
-                                                JavaScript
+                                                Built Docker containers to standardize development, testing, and staging environments
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Integrated RESTful APIs and handled state management
+                                                Integrated AWS S3 for secure storage and AWS Elastic Beanstalk for cloud deployments
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Participated in agile development processes and sprint
-                                                planning
+                                                Migrated legacy React projects to Next.js to significantly enhance SEO and rendering efficiency
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Contributed to improving code quality and development
-                                                workflows
+                                                Participated in agile sprints and optimized backend database queries to improve platform responsiveness
                                             </span>
                                         </li>
                                     </ul>
@@ -170,33 +162,31 @@ const ResumePage = () => {
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Built responsive websites using HTML5, CSS3, and
-                                                JavaScript
+                                                Built dynamic user interfaces using React.js, HTML5, CSS3, and JavaScript (ES6+)
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Assisted in React.js development and component creation
+                                                Assisted in developing Node.js and Express RESTful API endpoints for client projects
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Collaborated with designers to implement user interfaces
+                                                Introduced Docker for local development setup to resolve cross-environment discrepancies
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Performed cross-browser testing and bug fixes
+                                                Performed cross-browser testing, code debugging, and maintenance updates
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Learned and applied modern web development best
-                                                practices
+                                                Learned cloud infrastructure deployment basics using AWS EC2 instances
                                             </span>
                                         </li>
                                     </ul>
@@ -213,8 +203,7 @@ const ResumePage = () => {
                             Education &amp; Certifications
                         </h2>
                         <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                            Academic background and professional certifications in web
-                            development
+                            Academic background and professional certifications in full-stack development and cloud engineering
                         </p>
                     </div>
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
@@ -248,14 +237,13 @@ const ResumePage = () => {
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Specialized in Web Development and Software Engineering
+                                                Specialized in Cloud Computing, Distributed Systems, and Web Engineering
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Relevant Coursework: Data Structures, Algorithms, Web
-                                                Programming
+                                                Relevant Coursework: Data Structures, Distributed Systems, Cloud Architecture, Web Security
                                             </span>
                                         </li>
                                         <li className="flex items-start">
@@ -270,7 +258,7 @@ const ResumePage = () => {
                                     <div className="flex items-start justify-between mb-4">
                                         <div className="flex-1">
                                             <h4 className="text-xl font-bold text-gray-900 mb-2">
-                                                Full Stack Web Development Bootcamp
+                                                Cloud & Full Stack Development Bootcamp
                                             </h4>
                                             <p className="text-lg text-blue-600 font-semibold mb-1">
                                                 CodeAcademy Pro
@@ -285,27 +273,25 @@ const ResumePage = () => {
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Intensive 6-month program focused on modern web
-                                                technologies
+                                                Intensive 6-month program focused on MERN stack, Docker containerization, and AWS services
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Hands-on projects using React.js, JavaScript, HTML5, and
-                                                CSS3
+                                                Hands-on microservices development using React, Express, Node.js, and MongoDB
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Built 10+ full-stack applications during the program
+                                                Deployed 10+ full-stack production-ready applications to AWS
                                             </span>
                                         </li>
                                         <li className="flex items-start">
                                             <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                                             <span className="text-gray-700">
-                                                Top 5% of graduating className
+                                                Top 5% of graduating class
                                             </span>
                                         </li>
                                     </ul>
@@ -321,13 +307,13 @@ const ResumePage = () => {
                                     <div className="flex items-start justify-between">
                                         <div className="flex-1">
                                             <h4 className="text-lg font-bold text-gray-900 mb-2">
-                                                React Developer Certification
+                                                AWS Certified Solutions Architect – Associate
                                             </h4>
                                             <p className="text-blue-600 font-semibold mb-1">
-                                                Meta (Facebook)
+                                                Amazon Web Services
                                             </p>
                                             <p className="text-sm text-gray-500">
-                                                Credential ID: META-RD-2023-001
+                                                Credential ID: AWS-SAA-2023-889
                                             </p>
                                         </div>
                                         <div className="text-right">
@@ -341,13 +327,33 @@ const ResumePage = () => {
                                     <div className="flex items-start justify-between">
                                         <div className="flex-1">
                                             <h4 className="text-lg font-bold text-gray-900 mb-2">
-                                                JavaScript Advanced Certification
+                                                Docker Certified Associate (DCA)
                                             </h4>
                                             <p className="text-blue-600 font-semibold mb-1">
-                                                Mozilla Developer Network
+                                                Docker / Mirantis
                                             </p>
                                             <p className="text-sm text-gray-500">
-                                                Credential ID: MDN-JS-2022-045
+                                                Credential ID: DCA-2023-042
+                                            </p>
+                                        </div>
+                                        <div className="text-right">
+                                            <span className="inline-block bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">
+                                                2023
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="bg-white rounded-xl shadow-lg p-6">
+                                    <div className="flex items-start justify-between">
+                                        <div className="flex-1">
+                                            <h4 className="text-lg font-bold text-gray-900 mb-2">
+                                                Meta Full-Stack Developer Professional Certificate
+                                            </h4>
+                                            <p className="text-blue-600 font-semibold mb-1">
+                                                Meta (Coursera)
+                                            </p>
+                                            <p className="text-sm text-gray-500">
+                                                Credential ID: META-FS-2022-104
                                             </p>
                                         </div>
                                         <div className="text-right">
@@ -357,46 +363,25 @@ const ResumePage = () => {
                                         </div>
                                     </div>
                                 </div>
-                                <div className="bg-white rounded-xl shadow-lg p-6">
-                                    <div className="flex items-start justify-between">
-                                        <div className="flex-1">
-                                            <h4 className="text-lg font-bold text-gray-900 mb-2">
-                                                Responsive Web Design Certification
-                                            </h4>
-                                            <p className="text-blue-600 font-semibold mb-1">
-                                                freeCodeCamp
-                                            </p>
-                                            <p className="text-sm text-gray-500">
-                                                Credential ID: FCC-RWD-2021-789
-                                            </p>
-                                        </div>
-                                        <div className="text-right">
-                                            <span className="inline-block bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">
-                                                2021
-                                            </span>
-                                        </div>
-                                    </div>
-                                </div>
                                 <div className="bg-blue-50 rounded-xl p-6 border-2 border-blue-200">
                                     <h4 className="text-lg font-bold text-gray-900 mb-2">
                                         Continuous Learning
                                     </h4>
                                     <p className="text-gray-700 mb-4">
-                                        I'm committed to staying updated with the latest web
-                                        development trends and technologies.
+                                        I'm committed to staying updated with the latest cloud-native architecture, serverless patterns, and full-stack ecosystems.
                                     </p>
                                     <div className="flex flex-wrap gap-2">
                                         <span className="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">
-                                            React 18
+                                            MERN Stack
                                         </span>
                                         <span className="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">
-                                            Next.js 14
+                                            Next.js 14/15
                                         </span>
                                         <span className="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">
-                                            TypeScript
+                                            Docker & Kubernetes
                                         </span>
                                         <span className="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">
-                                            Tailwind CSS
+                                            AWS Services
                                         </span>
                                     </div>
                                 </div>
@@ -412,8 +397,7 @@ const ResumePage = () => {
                             Skills Overview
                         </h2>
                         <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                            Comprehensive skill set in modern web development technologies and
-                            practices
+                            Comprehensive skill set in MERN stack development, Next.js, Docker containerization, and AWS cloud management
                         </p>
                     </div>
                     <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -433,6 +417,10 @@ const ResumePage = () => {
                                     <div className="space-y-3">
                                         <div className="flex items-center">
                                             <div className="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                                            <span className="text-gray-700">Architectural Design</span>
+                                        </div>
+                                        <div className="flex items-center">
+                                            <div className="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
                                             <span className="text-gray-700">Problem Solving</span>
                                         </div>
                                         <div className="flex items-center">
@@ -445,15 +433,11 @@ const ResumePage = () => {
                                         </div>
                                         <div className="flex items-center">
                                             <div className="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
-                                            <span className="text-gray-700">Communication</span>
+                                            <span className="text-gray-700">Technical Communication</span>
                                         </div>
                                         <div className="flex items-center">
                                             <div className="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
                                             <span className="text-gray-700">Attention to Detail</span>
-                                        </div>
-                                        <div className="flex items-center">
-                                            <div className="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
-                                            <span className="text-gray-700">Time Management</span>
                                         </div>
                                         <div className="flex items-center">
                                             <div className="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
@@ -468,33 +452,33 @@ const ResumePage = () => {
                             </div>
                             <div>
                                 <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                                    Tools &amp; Software
+                                    Tools &amp; Infrastructure
                                 </h3>
                                 <div className="bg-gray-50 rounded-xl p-6">
                                     <div className="flex flex-wrap gap-2">
                                         <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
+                                            Docker / Docker Compose
+                                        </span>
+                                        <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
+                                            AWS (EC2, S3, ECS)
+                                        </span>
+                                        <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
+                                            Next.js
+                                        </span>
+                                        <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
+                                            MongoDB / Mongoose
+                                        </span>
+                                        <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
+                                            Node.js / Express
+                                        </span>
+                                        <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
                                             VS Code
-                                        </span>
-                                        <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
-                                            Figma
-                                        </span>
-                                        <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
-                                            Chrome DevTools
                                         </span>
                                         <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
                                             Postman
                                         </span>
                                         <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
-                                            Webpack
-                                        </span>
-                                        <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
-                                            npm/yarn
-                                        </span>
-                                        <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
-                                            ESLint
-                                        </span>
-                                        <span className="px-3 py-2 bg-white text-gray-700 rounded-lg text-sm font-medium shadow-sm">
-                                            Prettier
+                                            Git / GitHub Actions
                                         </span>
                                     </div>
                                 </div>
@@ -506,7 +490,7 @@ const ResumePage = () => {
                             Ready to Work Together?
                         </h3>
                         <p className="text-lg text-gray-600 mb-6">
-                            I'm always interested in new opportunities and exciting projects.
+                            I'm always interested in new opportunities, cloud-native projects, and full-stack challenges.
                             Let's discuss how I can contribute to your team's success.
                         </p>
                         <a

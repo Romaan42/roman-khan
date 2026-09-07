@@ -1,110 +1,139 @@
-import React from "react";
-import { FaFacebook, FaGithub, FaLinkedinIn, FaTwitter, FaWhatsapp } from "react-icons/fa";
+import Link from "next/link";
+import {
+    FaFacebookF,
+    FaGithub,
+    FaLinkedinIn,
+    FaTwitter,
+    FaWhatsapp,
+} from "react-icons/fa";
 import { IoMdMail } from "react-icons/io";
 
-
-
 export default function Footer() {
+    const year = new Date().getFullYear();
+
+    const socials = [
+        {
+            icon: <FaLinkedinIn />,
+            link: "https://www.linkedin.com/in/romaan-khan/",
+        },
+        {
+            icon: <FaGithub />,
+            link: "https://github.com/Romaan42",
+        },
+        {
+            icon: <FaTwitter />,
+            link: "https://x.com/romaan4103",
+        },
+        {
+            icon: <IoMdMail />,
+            link: "mailto:romaan4244@gmail.com",
+        },
+        {
+            icon: <FaWhatsapp />,
+            link: "https://wa.me/923416479008",
+        },
+        {
+            icon: <FaFacebookF />,
+            link: "https://www.facebook.com/roman.khan.538556",
+        },
+    ];
+
     return (
-        <footer className="bg-gray-900 text-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <footer className="bg-slate-950 text-gray-300">
+            <div className="max-w-7xl mx-auto px-6 py-14">
+
+                <div className="grid md:grid-cols-3 gap-10">
+
+                    {/* About */}
                     <div>
-                        <h3 className="text-xl font-bold mb-4 font-pacifico">Roman Khan</h3>
-                        <p className="text-gray-300 mb-4">
-                            Passionate web developer specializing in React.js and modern web
-                            technologies. Creating beautiful, functional, and user-friendly
-                            web experiences.
+                        <h2 className="text-3xl font-bold text-white mb-4">
+                            Roman Khan
+                        </h2>
+
+                        <p className="leading-7 text-gray-400">
+                            Full Stack Developer specializing in
+                            <span className="text-white font-medium">
+                                {" "}MERN Stack, Next.js, Python Flask, Docker,
+                                PostgreSQL, MySQL
+                            </span>{" "}
+                            and modern web technologies. Passionate about building fast,
+                            secure and scalable web applications.
                         </p>
                     </div>
+
+                    {/* Links */}
                     <div>
-                        <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
-                        <div className="space-y-2">
-                            <a
-                                href="/"
-                                className="text-gray-300 hover:text-white transition-colors block cursor-pointer"
-                            >
-                                Home
-                            </a>
-                            <a
-                                href="/projects"
-                                className="text-gray-300 hover:text-white transition-colors block cursor-pointer"
-                            >
-                                Projects
-                            </a>
-                            <a
-                                href="/resume"
-                                className="text-gray-300 hover:text-white transition-colors block cursor-pointer"
-                            >
-                                Resume
-                            </a>
-                            <a
-                                href="/contact"
-                                className="text-gray-300 hover:text-white transition-colors block cursor-pointer"
-                            >
-                                Contact
-                            </a>
-                        </div>
+                        <h3 className="text-xl font-semibold text-white mb-5">
+                            Quick Links
+                        </h3>
+
+                        <ul className="space-y-3">
+                            <li>
+                                <Link href="/" className="hover:text-blue-400 transition">
+                                    Home
+                                </Link>
+                            </li>
+
+                            <li>
+                                <Link href="/about" className="hover:text-blue-400 transition">
+                                    About
+                                </Link>
+                            </li>
+
+                            <li>
+                                <Link href="/project" className="hover:text-blue-400 transition">
+                                    Projects
+                                </Link>
+                            </li>
+
+                            <li>
+                                <Link href="/contact" className="hover:text-blue-400 transition">
+                                    Contact
+                                </Link>
+                            </li>
+                        </ul>
                     </div>
+
+                    {/* Social */}
                     <div>
-                        <h4 className="text-lg font-semibold mb-4">Connect</h4>
-                        <div className="flex space-x-4">
-                            <a
-                                href="https://www.linkedin.com/in/romaan-khan/" target="_blank"
-                                className="text-gray-300 hover:text-white transition-colors cursor-pointer"
-                            >
-                                <div className="text-2xl w-6 h-6 flex items-center justify-center">
-                                    <FaLinkedinIn />
-                                </div>
-                            </a>
-                            <a
-                                href="https://github.com/Romaan42" target="_blank"
-                                className="text-gray-300 hover:text-white transition-colors cursor-pointer"
-                            >
-                                <div className="text-2xl w-6 h-6 flex items-center justify-center">
-                                    <FaGithub />
-                                </div>
-                            </a>
-                            <a
-                                href="https://x.com/romaan4103" target="_blank"
-                                className="text-gray-300 hover:text-white transition-colors cursor-pointer"
-                            >
-                                <div className="text-2xl w-6 h-6 flex items-center justify-center">
-                                    <FaTwitter />
-                                </div>
-                            </a>
-                            <a
-                                href="romaan4244@gmail.com" target="_blank"
-                                className="text-gray-300 hover:text-white transition-colors cursor-pointer"
-                            >
-                                <div className="text-2xl w-6 h-6 flex items-center justify-center">
-                                    <IoMdMail />
-                                </div>
-                            </a>
-                            <a
-                                href="https://wa.me/+923416479008" target="_blank"
-                                className="text-gray-300 hover:text-white transition-colors cursor-pointer"
-                            >
-                                <div className="text-2xl w-6 h-6 flex items-center justify-center">
-                                    <FaWhatsapp />
-                                </div>
-                            </a>
-                            <a
-                                href="https://www.facebook.com/roman.khan.538556" target="_blank"
-                                className="text-gray-300 hover:text-white transition-colors cursor-pointer"
-                            >
-                                <div className="text-2xl w-6 h-6 flex items-center justify-center">
-                                    <FaFacebook />
-                                </div>
-                            </a>
+                        <h3 className="text-xl font-semibold text-white mb-5">
+                            Connect With Me
+                        </h3>
+
+                        <div className="flex flex-wrap gap-4">
+
+                            {socials.map((social, index) => (
+                                <a
+                                    key={index}
+                                    href={social.link}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="w-12 h-12 rounded-full bg-slate-800 hover:bg-blue-600 hover:scale-110 duration-300 flex items-center justify-center text-xl"
+                                >
+                                    {social.icon}
+                                </a>
+                            ))}
+
                         </div>
+
+                        <p className="mt-6 text-gray-400 text-sm">
+                            Let's build something amazing together 🚀
+                        </p>
                     </div>
                 </div>
-                <div className="border-t border-gray-800 mt-8 pt-8 text-center">
-                    <p className="text-gray-300">
-                        © 2024 Roman Khan. All rights reserved. Built with React &amp;
-                        Next.js
+
+                {/* Bottom */}
+
+                <div className="border-t border-slate-800 mt-12 pt-6 flex flex-col md:flex-row justify-between items-center">
+
+                    <p className="text-sm text-gray-500 text-center">
+                        © {year} <span className="text-white">Roman Khan</span>. All Rights Reserved.
                     </p>
+
+                    <p className="text-sm text-gray-500 mt-3 md:mt-0">
+                        Built with ❤️ using Next.js & Tailwind CSS
+                    </p>
+
                 </div>
             </div>
         </footer>
